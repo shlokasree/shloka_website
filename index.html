@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login - Hindu Festivals</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    color: black;
+}
+
+/* Background */
+.login-bg{
+    background-image: url("hindu.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+/* Container */
+.container{
+    margin-top: 120px;
+}
+
+/* Input fields */
+input{
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    color: black;
+}
+
+/* Button */
+button{
+    padding: 12px 20px;
+    margin: 15px;
+    font-size: 16px;
+    background-color: #ffb703;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover{
+    background-color: #fb8500;
+}
+
+</style>
+
+</head>
+
+<body class="login-bg">
+
+<div class="container">
+    <h1>Welcome to Festivals</h1>
+    <h3>Login to Continue</h3>
+
+    <form action="season.html" method="get">
+        <input type="text" name="name" placeholder="Enter Your Name" required><br>
+        <input type="email" name="email" placeholder="Enter Your Email" required><br>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+</body>
+</html>

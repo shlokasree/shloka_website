@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Seasonal Festivals</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Festival page background */
+.festival-bg{
+    background-color: #e6f4ea;
+    height: 100vh;
+}
+
+/* Container spacing */
+.container{
+    margin-top: 100px;
+}
+
+/* Buttons */
+button{
+    padding: 12px 20px;
+    margin: 15px;
+    font-size: 16px;
+    background-color: #ffb703;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover{
+    background-color: #fb8500;
+}
+
+</style>
+
+</head>
+
+<body class="festival-bg">
+
+<div class="container">
+<h1>Festivals Based on Selected Season</h1>
+<div id="festivalList"></div>
+</div>
+
+<script>
+
+var season = localStorage.getItem("season");
+
+var festivals = {
+
+summer:[
+"Holi",
+"Ram Navami",
+"Ugadi",
+"Baisakhi",
+"Hanuman Jayanti"
+],
+
+rainy:[
+"Janmashtami",
+"Raksha Bandhan",
+"Ganesh Chaturthi",
+"Onam",
+"Teej"
+],
+
+winter:[
+"Diwali",
+"Makar Sankranti",
+"Christmas",
+"Pongal",
+"Lohri"
+]
+
+};
+
+var listDiv=document.getElementById("festivalList");
+
+festivals[season].forEach(function(fest){
+
+var btn=document.createElement("button");
+btn.innerHTML=fest;
+
+btn.onclick=function(){
+localStorage.setItem("festival",fest);
+window.location.href="details.html";
+};
+
+listDiv.appendChild(btn);
+
+});
+
+</script>
+
+</body>
+</html>

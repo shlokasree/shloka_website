@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Festival Details</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Background */
+.details-bg{
+    background-color: #fff1c1;
+    height: 100vh;
+}
+
+/* Container spacing */
+.container{
+    margin-top: 100px;
+}
+
+/* Festival image */
+.festival-img{
+    width:350px;
+    height:230px;
+    border-radius:12px;
+    margin:20px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Button */
+button{
+    padding:12px 20px;
+    margin:15px;
+    font-size:16px;
+    background-color:#ffb703;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Button hover */
+button:hover{
+    background-color:#fb8500;
+}
+
+</style>
+
+</head>
+
+<body class="details-bg">
+
+<div class="container">
+
+<h1 id="festivalName"></h1>
+
+<img id="festivalImage" class="festival-img">
+
+<p id="description"></p>
+
+<button onclick="goNext()">Celebrate</button>
+
+</div>
+
+<script>
+
+var fest = localStorage.getItem("festival");
+
+var data = {
+
+"Holi":{
+img:"holi.jpg",
+desc:"Holi is the festival of colors. People celebrate by applying colors and sharing happiness."
+},
+
+"Ram Navami":{
+img:"srirama.jpg",
+desc:"Ram Navami celebrates the birth of Lord Sri Rama."
+},
+
+"Ugadi":{
+img:"ugadi.jpg",
+desc:"Ugadi is the Telugu New Year festival celebrated with special foods and prayers."
+},
+
+"Baisakhi":{
+img:"baisakhi.jpg",
+desc:"Baisakhi is a harvest festival celebrated mainly in Punjab with joy and dance."
+},
+
+"Hanuman Jayanti":{
+img:"hanuman.jpg",
+desc:"Hanuman Jayanti celebrates the birth of Lord Hanuman, symbol of strength and devotion."
+},
+
+"Janmashtami":{
+img:"janmashtami.jpg",
+desc:"Janmashtami celebrates the birth of Lord Krishna with devotion and midnight prayers."
+},
+
+"Raksha Bandhan":{
+img:"raksha.jpg",
+desc:"Raksha Bandhan celebrates the love and protection between brother and sister."
+},
+
+"Ganesh Chaturthi":{
+img:"ganesh.jpg",
+desc:"Ganesh Chaturthi celebrates the birth of Lord Ganesha."
+},
+
+"Onam":{
+img:"onam.jpg",
+desc:"Onam is a famous harvest festival of Kerala celebrated with flower decorations and feasts."
+},
+
+"Teej":{
+img:"teej.jpg",
+desc:"Teej is celebrated mainly by women for happiness and devotion."
+},
+
+"Diwali":{
+img:"diwali.jpg",
+desc:"Diwali is the festival of lights symbolizing victory of light over darkness."
+},
+
+"Makar Sankranti":{
+img:"sankranti.jpg",
+desc:"Makar Sankranti celebrates the harvest season and kite flying."
+},
+
+"Christmas":{
+img:"christmas.jpg",
+desc:"Christmas celebrates the birth of Jesus Christ."
+},
+
+"Pongal":{
+img:"pongal.jpg",
+desc:"Pongal is a harvest festival celebrated in Tamil Nadu."
+},
+
+"Lohri":{
+img:"lohri.jpg",
+desc:"Lohri is a winter festival celebrated with bonfires and dancing."
+}
+
+};
+
+document.getElementById("festivalName").innerHTML = fest;
+document.getElementById("festivalImage").src = data[fest].img;
+document.getElementById("description").innerHTML = data[fest].desc;
+
+function goNext(){
+window.location="enjoy.html";
+}
+
+</script>
+
+</body>
+</html>

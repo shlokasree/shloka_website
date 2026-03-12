@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Select Season</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Season background */
+.season-bg{
+    background-color: #e0f7fa;
+    height: 100vh;
+}
+
+/* Title */
+h2{
+    padding-top: 120px;
+    font-size: 30px;
+}
+
+/* Buttons */
+button{
+    padding: 12px 20px;
+    margin: 15px;
+    font-size: 16px;
+    background-color: #ffb703;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover{
+    background-color: #fb8500;
+}
+
+</style>
+
+<script>
+function go(season){
+    localStorage.season = season;
+    location = "festival.html";
+}
+</script>
+
+</head>
+
+<body class="season-bg">
+
+<h2>Select Season</h2>
+
+<button onclick="go('summer')">Summer</button>
+<button onclick="go('rainy')">Rainy</button>
+<button onclick="go('winter')">Winter</button>
+
+</body>
+</html>
